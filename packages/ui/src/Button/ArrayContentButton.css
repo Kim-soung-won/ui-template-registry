@@ -1,0 +1,23 @@
+.__array-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background-color: #e0e7ff;
+  color: #4f46e5;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.__array-item:hover {
+  background-color: #c7d2fe;
+}
+
+.dark .__array-item {
+  background-color: #4338ca;
+  color: #d8b4fe;
+}
+.dark .__array-item:hover {
+  background-color: #5b21b6;
+}

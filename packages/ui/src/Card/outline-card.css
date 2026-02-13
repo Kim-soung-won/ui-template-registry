@@ -1,0 +1,54 @@
+.outline-card {
+  padding: 0.75rem;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 0.5rem;
+  background-color: var(--card-outline-gray-bg);
+  border-color: var(--card-outline-gray-border);
+}
+
+
+.outline-card.slate {
+  background-color: var(--card-outline-slate-bg);
+  border-color: var(--card-outline-slate-border);
+}
+
+.outline-card.green {
+  background-color: var(--card-outline-green-bg);
+  border-color: var(--card-outline-green-border);
+}
+
+.outline-card.blue {
+  background-color: var(--card-outline-blue-bg);
+  border-color: var(--card-outline-blue-border);
+}
+
+.outline-card.purple {
+  background-color: var(--card-outline-purple-bg);
+  border-color: var(--card-outline-purple-border);
+}
+
+.outline-card.red {
+  background-color: var(--card-outline-red-bg);
+  border-color: var(--card-outline-red-border);
+}
+
+.outline-card.yellow {
+  background-color: var(--card-outline-yellow-bg);
+  border-color: var(--card-outline-yellow-border);
+}
+
+.outline-card.indigo {
+  background-color: var(--card-outline-indigo-bg);
+  border-color: var(--card-outline-indigo-border);
+}
+
+.outline-card.cyan {
+  background-color: var(--card-outline-cyan-bg);
+  border-color: var(--card-outline-cyan-border);
+}
+
+.outline-card.pink {
+  background-color: var(--card-outline-pink-bg);
+  border-color: var(--card-outline-pink-border);
+}

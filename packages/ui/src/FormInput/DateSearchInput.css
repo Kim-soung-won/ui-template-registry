@@ -1,0 +1,167 @@
+/* date-search-input.css */
+.date-search-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: transparent;
+  border-radius: 1rem;
+  transition: all 0.3s ease;
+  justify-content: space-between;
+}
+
+.date-input-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.25rem;
+  cursor: pointer;
+}
+
+.date-input-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+  padding-left: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  cursor: pointer;
+}
+
+.date-input {
+  padding: 0.625rem 1rem;
+  padding-right: 2.5rem;
+  border: 2px solid #cbd5e1;
+  border-radius: 0.75rem;
+  outline: none;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+  color: #1e293b;
+  background-color: #ffffff;
+  width: 100%;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.date-input:hover {
+  border-color: #bfdbfe;
+  background-color: #f8fafc;
+}
+
+.date-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  background-color: #ffffff;
+}
+
+.date-input::-webkit-calendar-picker-indicator {
+  display: none;
+}
+
+.calendar-icon {
+  position: absolute;
+  right: 0.75rem;
+  top: 65%;
+  transform: translateY(-50%);
+  width: 1rem;
+  height: 1rem;
+  color: #3b82f6;
+  pointer-events: none;
+  transition: all 0.2s ease;
+}
+
+.date-input-wrapper:hover .calendar-icon {
+  color: #2563eb;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.date-separator {
+  color: #cbd5e1;
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin-top: 1rem;
+  padding: 0 0.25rem;
+  user-select: none;
+}
+
+/* 다크모드 - .dark 클래스 기반 */
+.dark .date-search-container {
+  background: transparent;
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+.dark .date-search-container:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+  border-color: rgba(59, 130, 246, 0.4);
+}
+
+.dark .date-input-label {
+  color: #94a3b8;
+}
+
+.dark .date-input {
+  background-color: #1e293b;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+.dark .date-input:hover {
+  background-color: #334155;
+  border-color: #475569;
+}
+
+.dark .date-input:focus {
+  background-color: #1e293b;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.dark .calendar-icon {
+  color: #60a5fa;
+}
+
+.dark .date-input-wrapper:hover .calendar-icon {
+  color: #3b82f6;
+}
+
+.dark .date-separator {
+  color: #475569;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 640px) {
+  .date-search-container {
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .date-input-wrapper {
+    width: 100%;
+  }
+
+  .date-input {
+    width: 100%;
+  }
+
+  .date-separator {
+    transform: rotate(90deg);
+    margin: -0.5rem 0;
+  }
+}
+
+/* 애니메이션 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.date-search-container {
+  animation: fadeIn 0.3s ease;
+}

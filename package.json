@@ -1,0 +1,23 @@
+{
+  "name": "@we/ai-template",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "dev:docs": "npm run dev -w apps/docs",
+    "dev:ui": "npm run dev -w packages/ui",
+    "build:ui": "npm run build -w packages/ui",
+    "version:ui": "npm version patch -w packages/ui",
+    "publish:ui": "npm publish -w packages/ui"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "keywords": [],
+  "author": "",
+  "description": "",
+  "dependencies": {
+    "react-virtuoso": "^4.14.1"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "@we/ai-template",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/esm/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "http://gitlab.ifl.co.kr/api/v4/projects/988/packages/npm/"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rslib build",
+    "dev": "rslib build --watch",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "devDependencies": {
+    "@rsbuild/plugin-react": "^1.4.1",
+    "@rslib/core": "^0.16.0",
+    "@storybook/addon-essentials": "^8.6.14",
+    "@storybook/react": "^8.6.14",
+    "@storybook/react-vite": "^8.6.14",
+    "@types/crypto-js": "^4.2.2",
+    "@types/react": "^19.2.2",
+    "axios": "^1.7.9",
+    "lucide-react": "^0.475.0",
+    "react": "^19.2.0",
+    "storybook": "^8.6.14",
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0",
+    "zod": "^3.24.1",
+    "zustand": "^5.0.3"
+  },
+  "peerDependencies": {
+    "axios": "^1.7.9",
+    "lucide-react": ">=0.475",
+    "react": ">=18.2.0",
+    "react-dom": ">=18.2.0",
+    "react-hook-form": ">=7.0.0",
+    "zod": "^3.24.1",
+    "zustand": "^5.0.3"
+  },
+  "dependencies": {
+    "classnames": "^2.5.1",
+    "crypto-js": "^4.2.0",
+    "react-dropzone": "^11.4.2"
+  }
+}

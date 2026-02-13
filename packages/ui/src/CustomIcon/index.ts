@@ -1,0 +1,1 @@
+export { CalendarIconLabel } from "./CalendarIconLabel";

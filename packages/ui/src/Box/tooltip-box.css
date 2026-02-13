@@ -1,0 +1,35 @@
+/* tooltip-box.css - TooltipBadge styles copied and adapted */
+
+/* Box와 Tooltip을 감싸는 컨테이너 */
+.__tooltip-box-wrapper {
+  display: inline-flex;
+  width: max-content; /* 내부 콘텐츠에 맞게 너비 조절 */
+}
+
+/* 툴팁 텍스트 박스 스타일 */
+.__tooltip-box-message {
+  width: max-content;
+  max-width: 350px; /* 너무 길어지지 않게 제한 */
+  background-color: rgba(0, 0, 0, 0.85); /* 짙은 반투명 배경 */
+  color: #fff;
+  text-align: center;
+  border-radius: 4px;
+  padding: 4px 8px;
+  
+  /* 폰트 스타일 */
+  font-size: 0.75rem;
+  font-weight: normal;
+  line-height: 1.2;
+  white-space: normal; /* 긴 텍스트 줄바꿈 허용 */
+
+  word-break: break-all;    /* 2. (핵심) URL처럼 긴 단어도 강제로 끊어서 줄바꿈 */
+  overflow-wrap: anywhere;  /* 3. (보완) 넘치는 텍스트를 상자 안으로 줄바꿈 처리 */
+
+  z-index: 9999;
+  pointer-events: none;
+}
+
+/* 말풍선 화살표 - 포탈 버전에서 제거 */
+/* .__tooltip-box-message::after { ... } 제거 */
+
+/* 마우스를 올렸을 때 표시 - JS로 제어하므로 CSS 호버 제거 */

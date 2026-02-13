@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  pre,
+  code {
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier,
+      monospace;
+  }
+
+  pre {
+    overflow-x: auto;
+    background: theme("colors.slate.800");
+    color: theme("colors.slate.300");
+    padding: 1rem;
+    border-radius: 0.5rem; 
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .dark pre {
+    background: theme("colors.slate.900");
+    color: theme("colors.slate.300");
+  }
+
+  /* Shiki가 생성하는 인라인 code 태그에 대한 추가 스타일 */
+  pre > code {
+    display: block;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+}

@@ -1,0 +1,109 @@
+.enhanced-table-wrapper {
+  background-color: rgb(255 255 255);
+  border-radius: 0.25rem; 
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  border-width: 1px;
+  border-color: rgb(226 232 240);
+  overflow: hidden;
+}
+/* 수정: .dark 셀렉터 사용 */
+.dark .enhanced-table-wrapper {
+  background-color: rgb(30 41 59);
+  border-color: rgb(51 65 85);
+}
+
+.enhanced-table-scroll-container {
+  overflow-x: auto;
+}
+
+.enhanced-table {
+  width: 100%;
+}
+
+.enhanced-table-head {
+  background-color: rgb(248 250 252);
+}
+/* 수정: .dark 셀렉터 사용 */
+.dark .enhanced-table-head {
+  background-color: rgb(51 65 85);
+}
+
+.enhanced-table-th {
+  padding-left: 1.5rem; /* 24px */
+  padding-right: 1.5rem; /* 24px */
+  padding-top: 0.75rem; /* 12px */
+  padding-bottom: 0.75rem; /* 12px */
+  text-align: center;
+  font-size: 0.75rem; /* 12px */
+  line-height: 1rem; /* 16px */
+  font-weight: 500;
+  color: rgb(100 116 139);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: center;
+  vertical-align: middle;
+  height: 100%;
+  display: table-cell;
+}
+/* 수정: .dark 셀렉터 사용 */
+.dark .enhanced-table-th {
+  color: rgb(203 213 225);
+}
+
+.enhanced-table-body > :not([hidden]) ~ :not([hidden]) {
+  border-top-width: 1px;
+  border-color: rgb(226 232 240);
+}
+/* 수정: .dark 셀렉터 사용 */
+.dark .enhanced-table-body > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgb(51 65 85);
+}
+
+.enhanced-table-row {
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+  border-bottom: 1px solid var(--table-row-border-bottom); /* slate-200 */
+}
+
+.enhanced-table-row:hover {
+  background-color: var(--table-row-bg-hover);
+}
+.enhanced-table-row.selected {
+  background-color: var(--table-row-bg-selected);
+}
+
+.enhanced-table-td {
+  padding-left: 1rem; 
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  white-space: nowrap;
+  text-align: center;
+}
+.enhanced-table-placeholder {
+  padding: 1.5rem;
+  text-align: center;
+  color: rgb(100 116 139);
+}
+/* 수정: .dark 셀렉터 사용 */
+.dark .enhanced-table-placeholder {
+  color: rgb(148 163 184);
+}
+
+.table-cell-common {
+  text-align: center;
+  vertical-align: middle;
+  height: 100%;
+  display: table-cell;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  color: var(--input-text); /* slate-700 */
+}
+
+.checkbox-cell {
+  width: 48px;
+}
+
+.checkbox-cell input[type="checkbox"] {
+  cursor: pointer;
+}

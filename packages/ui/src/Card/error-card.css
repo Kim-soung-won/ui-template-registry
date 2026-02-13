@@ -1,0 +1,20 @@
+.error-card-container {
+  display: flex;
+  gap: 1rem;
+
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  color: #dc2626;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+html[data-bs-theme="dark"] .error-card-container {
+  background-color: rgba(127, 29, 29, 0.3);
+  border-color: #991b1b;
+
+  color: #f87171;
+}

@@ -1,0 +1,34 @@
+/* tooltip-badge.css */
+
+/* Badge와 Tooltip을 감싸는 컨테이너 */
+.__tooltip-wrapper {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* 툴팁 텍스트 박스 스타일 */
+.__tooltip-message {
+  width: max-content;
+  max-width: 350px; /* 너무 길어지지 않게 제한 */
+  background-color: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  text-align: center;
+  border-radius: 4px;
+  padding: 4px 8px;
+  
+  /* 폰트 스타일 */
+  font-size: 0.75rem;
+  font-weight: normal;
+  line-height: 1.2;
+  white-space: normal;
+
+  word-break: break-all;    /* 2. (핵심) URL처럼 긴 단어도 강제로 끊어서 줄바꿈 */
+  overflow-wrap: anywhere;  /* 3. (보완) 넘치는 텍스트를 상자 안으로 줄바꿈 처리 */
+
+  z-index: 9999;
+  pointer-events: none;
+}
+
+/* 말풍선 화살표 (선택 사항 - 포탈 사용 시 위치 계산 복잡하므로 일단 심플하게 제거하거나 유지하려면 추가 계산 필요) */
+/* 포탈 버전에서는 화살표 위치도 JS로 계산하거나, 툴팁 내부에 포함시켜야 함. 
+   여기서는 심플함을 위해 제거. 필요시 내부에 span을 더 두어 구현 가능. */

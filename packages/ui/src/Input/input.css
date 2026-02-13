@@ -1,0 +1,321 @@
+.__custom-form-input {
+  width: 100%;
+  padding: var(--form-input-padding);
+  border: 2px solid var(--input-border);
+  border-radius: var(--form-input-border-radius);
+
+  background-color: var(--input-bg);
+  color: var(--input-text);
+  height: var(--form-input-height);
+}
+
+.__copy-form-input {
+  width: 100%;
+  padding: var(--form-input-padding);
+  border: 2px solid var(--input-border);
+  border-radius: var(--form-input-border-radius);
+
+  background-color: var(--input-bg);
+  color: var(--input-text);
+  height: var(--form-input-height);
+}
+
+.__copy-form-input:disabled {
+  cursor: not-allowed;
+}
+
+.__custom-form-textarea {
+  height: var(--form-textarea-height);
+}
+
+.__custom-form-input:disabled {
+  background-color: var(--input-disabled-bg);
+  color: var(--input-disabled-color);
+  cursor: not-allowed;
+}
+
+.__custom-form-input:focus {
+  outline: none;
+  border-color: var(--input-border-focus);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  background-color: var(--input-bg-focus);
+}
+
+.__custom-form-feedback-invalid {
+  display: block;
+  width: 100%;
+  margin-top: 0.25rem;
+  font-size: var(--form-label-font-size);
+  color: var(--input-invalid-text-color);
+}
+
+.__custom-form-group {
+  margin-bottom: 0.5rem; 
+}
+
+.__custom-form-label {
+  display: inline-block; 
+  margin-bottom: var(--form-label-margin-bottom); 
+  font-weight: var(--form-label-font-weight);
+  font-size: var(--form-label-font-size);
+  padding-left: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: var(--form-label-letter-spacing);
+  color: var(--input-label-color);
+}
+
+.text-danger {
+  color: var(--input-invalid-text-color);
+}
+
+
+.__input-toggle-btn {
+  position: absolute;
+  right: 0.75rem; 
+  top: 50%;
+  transform: translateY(-50%); 
+  background: transparent;
+  border: none;
+  padding: 0.25rem;
+  cursor: pointer;
+  line-height: 1; 
+  color: var(--btn-blue-high-bg);
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.__input-error {
+  top: 30% !important;
+}
+
+.__input-toggle-btn:hover {
+  color: var(--btn-blue-high-hover-bg);
+}
+
+.__custom-form-input-with-icon {
+  padding-right: 2.75rem !important; 
+}
+
+.__custom-form-description {
+  font-style: italic;
+  margin-bottom: var(--form-description-margin-bottom);
+  color: var(--input-description-color);
+  font-size: var(--form-description-font-size);
+}
+.__custom-form-switch {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 1.5rem; /* 텍스트 라인 높이와 맞춤 */
+}
+
+/* 실제 인풋 (네모난 체크박스 모양) */
+.__custom-form-switch-input {
+  /* 기본 브라우저 스타일 제거 */
+  appearance: none;
+  -webkit-appearance: none;
+  
+  /* 크기 및 모양 */
+  width: 1.25rem;       /* 20px */
+  height: 1.25rem;      /* 20px */
+  border: 1px solid var(--input-border); /* slate-300 */
+  border-radius: 0.25rem; /* rounded (약간 둥근 사각형) */
+  background-color: var(--input-bg);
+  
+  /* 배치 및 커서 */
+  margin: 0;
+  cursor: pointer;
+  
+  /* 체크 아이콘 배치 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  
+  transition: all 0.15s ease-in-out;
+}
+
+/* Hover 상태 */
+.__custom-form-switch-input:hover {
+  background-color: rgb(248, 250, 252); /* slate-50 */
+  border-color: rgb(148, 163, 184);     /* slate-400 */
+}
+
+/* Checked (체크됨) 상태 */
+.__custom-form-switch-input:checked {
+  background-color: rgb(59, 130, 246); /* blue-600 */
+  border-color: rgb(59, 130, 246);
+  
+  /* SVG 체크 아이콘 (흰색) */
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
+}
+
+/* Focus 상태 (접근성) */
+.__custom-form-switch-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgb(255, 255, 255), 0 0 0 4px rgb(59, 130, 246);
+}
+
+/* Disabled (비활성화) 상태 */
+.__custom-form-switch-input:disabled {
+  cursor: not-allowed;
+  background-color: rgb(241, 245, 249); /* slate-100 */
+  border-color: rgb(203, 213, 225);     /* slate-300 */
+  background-image: none; /* 체크되어 있어도 아이콘 숨김 (필요시 제거 가능) */
+}
+
+.__custom-form-switch-input:disabled:checked {
+  background-color: rgb(203, 213, 225); /* 체크된 상태에서 비활성화 시 회색 배경 */
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
+}
+
+/* Invalid (에러) 상태 */
+.__custom-form-switch.is-invalid .__custom-form-switch-input {
+  border-color: rgb(220, 38, 38); /* red-600 */
+}
+
+/* Invalid 상태에서 포커스 */
+.__custom-form-switch.is-invalid .__custom-form-switch-input:focus {
+  box-shadow: 0 0 0 2px rgb(255, 255, 255), 0 0 0 4px rgb(220, 38, 38);
+}
+
+
+.__custom-form-radio-group {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Radio Input Styles */
+.__custom-form-radio-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.__custom-form-radio-input {
+  /* Remove default appearance */
+  appearance: none;
+  -webkit-appearance: none;
+
+  /* Size and Shape */
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 1px solid var(--input-border);
+  border-radius: 50%; /* Circle */
+  background-color: var(--input-bg);
+
+  margin: 0;
+  cursor: pointer;
+  
+  /* Center the dot */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+
+  transition: all 0.15s ease-in-out;
+}
+
+.__custom-form-radio-input:hover {
+  background-color: rgb(248, 250, 252); /* slate-50 */
+  border-color: rgb(148, 163, 184);     /* slate-400 */
+}
+
+.__custom-form-radio-input:checked {
+  background-color: rgb(59, 130, 246); /* blue-600 */
+  border-color: rgb(59, 130, 246);
+  
+  /* White dot in center */
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");
+}
+
+.__custom-form-radio-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgb(255, 255, 255), 0 0 0 4px rgb(59, 130, 246);
+}
+
+.__custom-form-radio-input:disabled {
+  cursor: not-allowed;
+  background-color: rgb(241, 245, 249); /* slate-100 */
+  border-color: rgb(203, 213, 225);     /* slate-300 */
+  background-image: none;
+}
+
+.__custom-form-radio-input:disabled:checked {
+   background-color: rgb(203, 213, 225);
+   background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");
+}
+
+/* Invalid state */
+.__custom-form-radio-item.is-invalid .__custom-form-radio-input {
+  border-color: rgb(220, 38, 38); /* red-600 */
+}
+
+.__custom-form-radio-item.is-invalid .__custom-form-radio-input:focus {
+  box-shadow: 0 0 0 2px rgb(255, 255, 255), 0 0 0 4px rgb(220, 38, 38);
+}
+
+/* Label style */
+.__custom-form-radio-label {
+    font-size: var(--form-label-font-size);
+    color: var(--input-text);
+    user-select: none;
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   Dark Mode Support
+   ========================================= */
+
+.dark .__custom-form-switch-input {
+  background-color: rgb(30, 41, 59); /* slate-800 */
+  border-color: rgb(71, 85, 105);    /* slate-600 */
+}
+
+.dark .__custom-form-switch-input:hover {
+  background-color: rgb(51, 65, 85); /* slate-700 */
+  border-color: rgb(148, 163, 184);  /* slate-400 */
+}
+
+.dark .__custom-form-switch-input:checked {
+  background-color: rgb(59, 130, 246); /* blue-600 */
+  border-color: rgb(59, 130, 246);
+}
+
+.dark .__custom-form-switch-input:disabled {
+  background-color: rgb(15, 23, 42); /* slate-900 */
+  border-color: rgb(51, 65, 85);     /* slate-700 */
+}
+
+.dark .__custom-form-switch.is-invalid .__custom-form-switch-input {
+  border-color: rgb(248, 113, 113); /* red-400 */
+}
+
+/* Radio Dark Mode */
+.dark .__custom-form-radio-input {
+  background-color: rgb(30, 41, 59); /* slate-800 */
+  border-color: rgb(71, 85, 105);    /* slate-600 */
+}
+
+.dark .__custom-form-radio-input:hover {
+  background-color: rgb(51, 65, 85); /* slate-700 */
+  border-color: rgb(148, 163, 184);  /* slate-400 */
+}
+
+.dark .__custom-form-radio-input:checked {
+  background-color: rgb(59, 130, 246); /* blue-600 */
+  border-color: rgb(59, 130, 246);
+}
+
+.dark .__custom-form-radio-input:disabled {
+  background-color: rgb(15, 23, 42); /* slate-900 */
+  border-color: rgb(51, 65, 85);     /* slate-700 */
+}
+
+.dark .__custom-form-radio-item.is-invalid .__custom-form-radio-input {
+  border-color: rgb(248, 113, 113); /* red-400 */
+}

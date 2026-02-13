@@ -1,0 +1,385 @@
+.__btn {
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  width: fit-content;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 1rem; 
+  line-height: 1.5rem; 
+  font-weight: 500;
+  transition-property: color, background-color;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+  white-space: nowrap;
+}
+
+.__sm-btn {
+  padding: 0.25rem 0.75rem;
+}
+
+.edit-btn {
+  background-color: var(--btn-indigo-bg);
+  color: var(--btn-indigo-text);
+}
+.edit-btn:hover {
+  background-color: var(--btn-indigo-hover-bg);
+}
+
+.slate-btn {
+  background-color: var(--btn-slate-bg);
+  color: var(--btn-slate-text);
+}
+.slate-btn:hover {
+  background-color: var(--btn-slate-hover-bg);
+}
+
+.gray-btn {
+  background-color: var(--btn-gray-bg);
+  color: var(--btn-gray-text);
+}
+.gray-btn:hover {
+  background-color: var(--btn-gray-hover-bg);
+}
+
+.cancel-btn {
+  background-color: var(--btn-gray-bg);
+  color: var(--btn-gray-text);
+}
+.cancel-btn:hover {
+  background-color: var(--btn-gray-hover-bg);
+}
+
+.close-btn {
+  background-color: var(--btn-gray-bg);
+  color: var(--btn-gray-text);
+}
+.close-btn:hover {
+  background-color: var(--btn-gray-hover-bg);
+}
+
+
+.delete-btn {
+  background-color: var(--btn-red-bg);
+  color: var(--btn-red-text);
+}
+.delete-btn:hover {
+  background-color: var(--btn-red-hover-bg);
+}
+.red-btn {
+  background-color: var(--btn-red-bg); 
+  color: var(--btn-red-text); 
+}
+.red-btn:hover {
+  background-color: var(--btn-red-hover-bg); 
+}
+
+.yellow-btn {
+  background-color: var(--btn-yellow-bg); 
+  color: var(--btn-yellow-text); 
+}
+.yellow-btn:hover {
+  background-color: var(--btn-yellow-hover-bg); 
+}
+
+.save-btn {
+  background-color: var(--btn-green-bg); 
+  color: var(--btn-green-text); 
+}
+.save-btn:hover {
+  background-color: var(--btn-green-hover-bg); 
+}
+
+.green-btn {
+  background-color: var(--btn-green-bg); 
+  color: var(--btn-green-text); 
+}
+.green-btn:hover {
+  background-color: var(--btn-green-hover-bg); 
+}
+
+.confirm-btn {
+  background-color: var(--btn-blue-bg); 
+  color: var(--btn-blue-text);
+}
+.confirm-btn:hover {
+  background-color: var(--btn-blue-hover-bg);
+}
+
+.blue-btn {
+  background-color: var(--btn-blue-bg); 
+  color: var(--btn-blue-text);
+}
+.blue-btn:hover {
+  background-color: var(--btn-blue-hover-bg);
+}
+
+.indigo-btn {
+  background-color: var(--btn-indigo-bg); 
+  color: var(--btn-indigo-text);
+}
+.indigo-btn:hover {
+  background-color: var(--btn-indigo-hover-bg);
+}
+
+.playground-btn {
+  background-color: var(--btn-purple-bg);
+  color: var(--btn-purple-text);
+}
+.playground-btn:hover {
+  background-color: var(--btn-purple-hover-bg);
+}
+
+.purple-btn {
+  background-color: var(--btn-purple-bg); 
+  color: var(--btn-purple-text);
+}
+.purple-btn:hover {
+  background-color: var(--btn-purple-hover-bg);
+}
+
+.pink-btn {
+  background-color: var(--btn-pink-bg); 
+  color: var(--btn-pink-text);
+}
+.pink-btn:hover {
+  background-color: var(--btn-pink-hover-bg);
+}
+
+.cyan-btn {
+  background-color: var(--btn-cyan-bg); 
+  color: var(--btn-cyan-text);
+}
+.cyan-btn:hover {
+  background-color: var(--btn-cyan-hover-bg);
+}
+
+.toggle-btn {
+  border: none;
+  position: relative;
+  display: inline-flex;
+  height: 26px;
+  width: 56px;
+  border-radius: 9999px;
+  background-color: #cbd5e1;
+  cursor: pointer;
+  transition: background-color 200ms ease-in-out;
+}
+
+.toggle-btn-switch {
+  position: absolute;
+  display: inline-block;
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+
+  top: 5px;
+  left: 5px;
+  transform: translateX(0); 
+  transition: transform 200ms ease-in-out;
+}
+
+.toggle-btn.checked .toggle-btn-switch {
+
+  transform: translateX(28px); 
+}
+
+.toggle-btn.checked {
+  background-color: #2563eb;
+}
+
+.dark .toggle-btn {
+  background-color: #475569;
+}
+.dark .toggle-btn.checked {
+  background-color: #2563eb;
+}
+
+.__btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.split-button-container {
+  position: relative;
+  display: inline-flex;
+}
+
+.split-button-group {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.split-button-main {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.split-button-trigger {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  padding-left: 0.5rem;  
+  padding-right: 0.5rem; 
+  border-left: 1px solid var(--btn-gray-hover-bg, rgba(0, 0, 0, 0.1));
+}
+
+.split-button-dropdown {
+  position: absolute;
+  top: calc(100% + 4px); 
+  right: 0;
+  min-width: 160px;
+  z-index: 50;
+  
+  background-color: var(--card-bg, white);
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 0.375rem; 
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  
+  display: flex;
+  flex-direction: column;
+  padding: 0.25rem;
+}
+
+.split-button-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.875rem; 
+  color: inherit;
+  border-radius: 0.25rem;
+  white-space: nowrap;
+}
+
+.split-button-item:hover {
+  background-color: var(--btn-gray-bg, #f3f4f6);
+}
+.dark .split-button-trigger {
+  border-left: 1px solid var(--dark-btn-gray-hover-bg, rgba(255, 255, 255, 0.1));
+}
+
+.dark .split-button-dropdown {
+  /* 다크 모드 카드 배경색 및 테두리색 (TailwindCSS Dark 모드 색상 예시) */
+  background-color: var(--dark-card-bg, #1f2937); 
+  border: 1px solid var(--dark-border-color, #374151);
+}
+
+.dark .split-button-item:hover {
+  /* 다크 모드 호버 배경색 */
+  background-color: var(--dark-btn-gray-bg, #374151);
+}
+
+
+/* High Saturation Overrides */
+
+/* Slate */
+.slate-btn.high-saturation {
+  background-color: var(--btn-slate-high-bg);
+  color: var(--btn-slate-high-text);
+}
+.slate-btn.high-saturation:hover {
+  background-color: var(--btn-slate-high-hover-bg);
+}
+
+/* Gray */
+.gray-btn.high-saturation,
+.cancel-btn.high-saturation,
+.close-btn.high-saturation {
+  background-color: var(--btn-gray-high-bg);
+  color: var(--btn-gray-high-text);
+}
+.gray-btn.high-saturation:hover,
+.cancel-btn.high-saturation:hover,
+.close-btn.high-saturation:hover {
+  background-color: var(--btn-gray-high-hover-bg);
+}
+
+/* Red */
+.red-btn.high-saturation,
+.delete-btn.high-saturation {
+  background-color: var(--btn-red-high-bg);
+  color: var(--btn-red-high-text);
+}
+.red-btn.high-saturation:hover,
+.delete-btn.high-saturation:hover {
+  background-color: var(--btn-red-high-hover-bg);
+}
+
+/* Yellow */
+.yellow-btn.high-saturation {
+  background-color: var(--btn-yellow-high-bg);
+  color: var(--btn-yellow-high-text);
+}
+.yellow-btn.high-saturation:hover {
+  background-color: var(--btn-yellow-high-hover-bg);
+}
+
+/* Green */
+.green-btn.high-saturation,
+.save-btn.high-saturation {
+  background-color: var(--btn-green-high-bg);
+  color: var(--btn-green-high-text);
+}
+.green-btn.high-saturation:hover,
+.save-btn.high-saturation:hover {
+  background-color: var(--btn-green-high-hover-bg);
+}
+
+/* Blue */
+.blue-btn.high-saturation,
+.confirm-btn.high-saturation {
+  background-color: var(--btn-blue-high-bg);
+  color: var(--btn-blue-high-text);
+}
+.blue-btn.high-saturation:hover,
+.confirm-btn.high-saturation:hover {
+  background-color: var(--btn-blue-high-hover-bg);
+}
+
+/* Indigo */
+.indigo-btn.high-saturation,
+.edit-btn.high-saturation {
+  background-color: var(--btn-indigo-high-bg);
+  color: var(--btn-indigo-high-text);
+}
+.indigo-btn.high-saturation:hover,
+.edit-btn.high-saturation:hover {
+  background-color: var(--btn-indigo-high-hover-bg);
+}
+
+/* Purple */
+.purple-btn.high-saturation,
+.playground-btn.high-saturation {
+  background-color: var(--btn-purple-high-bg);
+  color: var(--btn-purple-high-text);
+}
+.purple-btn.high-saturation:hover,
+.playground-btn.high-saturation:hover {
+  background-color: var(--btn-purple-high-hover-bg);
+}
+
+/* Pink */
+.pink-btn.high-saturation {
+  background-color: var(--btn-pink-high-bg);
+  color: var(--btn-pink-high-text);
+}
+.pink-btn.high-saturation:hover {
+  background-color: var(--btn-pink-high-hover-bg);
+}
+
+/* Cyan */
+.cyan-btn.high-saturation {
+  background-color: var(--btn-cyan-high-bg);
+  color: var(--btn-cyan-high-text);
+}
+.cyan-btn.high-saturation:hover {
+  background-color: var(--btn-cyan-high-hover-bg);
+}

@@ -1,0 +1,94 @@
+/* icon-and-description-button.css */
+
+.__icon-desc-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* gap-2 */
+  padding: 0.75rem; /* p-3 */
+  width: 100%;
+  text-align: left;
+  
+  background-color: var(--input-bg);
+  border: 1px solid var(--toggle-slide-border);
+  border-radius: var(--form-input-border-radius);
+  
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  
+  /* Reset button styles */
+  font-family: inherit;
+  margin: 0;
+}
+
+/* Hover state */
+.__icon-desc-btn:hover {
+  /* Using card-outline-slate-bg for a subtle hover effect (slate-50 equivalent) */
+  background-color: var(--card-outline-slate-bg);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+}
+
+/* Dark mode overrides are handled by variables, but specific adjustments can remain if needed */
+.dark .__icon-desc-btn:hover {
+  background-color: var(--btn-slate-bg); /* darker hover for dark mode */
+}
+
+/* Disabled state */
+.__icon-desc-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.__icon-desc-btn:disabled:hover {
+  box-shadow: none;
+  background-color: var(--input-bg); /* reset hover bg */
+}
+
+/* Icon Wrapper */
+.__icon-desc-btn-icon-wrapper {
+  width: 2rem; /* w-8 */
+  height: 2rem; /* h-8 */
+  border-radius: var(--form-input-border-radius);
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  
+  transition: transform 0.2s ease;
+}
+
+/* Group hover equivalent for scaling icon */
+.__icon-desc-btn:hover .__icon-desc-btn-icon-wrapper {
+  transform: scale(1.05);
+}
+
+/* Content */
+.__icon-desc-btn-content {
+  flex: 1;
+  min-width: 0; /* min-w-0 for truncating */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title */
+.__icon-desc-btn-title {
+  font-size: var(--form-label-font-size);
+  font-weight: 500;
+  color: var(--input-text);
+  
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0;
+}
+
+/* Description */
+.__icon-desc-btn-desc {
+  font-size: 0.75rem; /* text-xs */
+  color: var(--input-label-color);
+  
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0;
+}

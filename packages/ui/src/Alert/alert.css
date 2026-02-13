@@ -1,0 +1,133 @@
+/* [수정] 배경(Backdrop)을 위한 Fade In/Out 애니메이션 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    /* [수정] translate(X, Y) 함수 사용 */
+    transform: translate(-50%, -50px);
+    opacity: 0;
+  }
+  to {
+    /* [수정] translate(X, Y) 함수 사용 */
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    /* [수정] translate(X, Y) 함수 사용 */
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+  to {
+    /* [수정] translate(X, Y) 함수 사용 */
+    transform: translate(-50%, -50px);
+    opacity: 0;
+  }
+}
+
+.__alert-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* [수정] 배경을 어둡게 처리 */
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 9998;
+  /* [추가] 부드러운 등장을 위해 애니메이션 적용 */
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* [추가] Backdrop 퇴장 애니메이션 */
+.__alert-backdrop.exit {
+  animation: fadeOut 0.3s ease-in forwards;
+}
+
+.__alert-container {
+  position: fixed;
+  top: 10%;
+  left: 50%;
+  z-index: 9999;
+
+  /* [수정] 애니메이션 기본 상태 */
+  transform: translateX(-50%);
+  opacity: 0;
+
+  /* [스타일 개선] */
+  background-color: #fff;
+  border-radius: 0.75rem; /* 둥근 모서리 */
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1),
+    0 8px 10px -6px rgb(0 0 0 / 0.1); /* 그림자 */
+  overflow: hidden; /* 둥근 모서리 적용을 위해 */
+}
+
+/* [다크 모드] */
+.dark .__alert-container {
+  background-color: rgb(30, 41, 55); /* slate-800 */
+}
+
+.__alert-container.enter {
+  animation: slideDown 0.3s ease-out forwards;
+}
+
+.__alert-container.exit {
+  animation: slideUp 0.3s ease-in forwards;
+}
+
+.__alert-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  /* padding은 content/footer로 이동 */
+}
+
+.__alert-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem; /* p-6 */
+  gap: 15px;
+
+  /* [스타일 개선] */
+  color: rgb(55, 65, 81); /* slate-700 */
+  font-weight: 500;
+}
+
+/* [다크 모드] */
+.dark .__alert-content {
+  color: rgb(209, 213, 219); /* slate-300 */
+}
+
+.__alert-footer {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  gap: 10px;
+  /* [수정] 패딩 및 배경색 */
+  padding: 0.5rem 1rem; /* px-6 py-4 */
+  background-color: rgb(249, 250, 251); /* slate-50 */
+  border-top: 1px solid rgb(229, 231, 235); /* slate-200 */
+}
+
+/* [다크 모드] */
+.dark .__alert-footer {
+  background-color: rgba(55, 65, 81, 0.3); /* slate-700/30 */
+  border-top-color: rgb(55, 65, 81); /* slate-700 */
+}

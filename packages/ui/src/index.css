@@ -1,0 +1,352 @@
+:root {
+  /* Standard (Pastel/Low Saturation) */
+  --btn-slate-bg: transparent;
+  --btn-slate-text: #334155;
+  --btn-slate-hover-bg: #f1f5f9;
+
+  --btn-gray-bg: #f9fafb;
+  --btn-gray-text: #374151;
+  --btn-gray-hover-bg: #f3f4f6;
+
+  --btn-red-bg: #fef2f2;
+  --btn-red-text: #dc2626;
+  --btn-red-hover-bg: #fee2e2;
+
+  --btn-yellow-bg: #fefce8;
+  --btn-yellow-text: #a16207;
+  --btn-yellow-hover-bg: #fef9c3;
+
+  --btn-green-bg: #dcfce7;
+  --btn-green-text: #15803d;
+  --btn-green-hover-bg: #bbf7d0;
+
+  --btn-blue-bg: #dbeafe;
+  --btn-blue-text: #1d4ed8;
+  --btn-blue-hover-bg: #bfdbfe;
+
+  --btn-indigo-bg: #eef2ff;
+  --btn-indigo-text: #4338ca;
+  --btn-indigo-hover-bg: #e0e7ff;
+
+  --btn-purple-bg: #faf5ff;
+  --btn-purple-text: #9333ea;
+  --btn-purple-hover-bg: #f3e8ff;
+
+  --btn-pink-bg: #fdf2f8;
+  --btn-pink-text: #be185d;
+  --btn-pink-hover-bg: #fce7f3;
+
+  --btn-cyan-bg: #ecfeff;
+  --btn-cyan-text: #0e7490;
+  --btn-cyan-hover-bg: #cffafe;
+
+  --toggle-bg: #cbd5e1;
+  --toggle-bg-checked: #2563eb;
+  --toggle-fg: #ffffff;
+
+  /* High Saturation Variants */
+  --btn-slate-high-bg: #475569;
+  --btn-slate-high-text: #ffffff;
+  --btn-slate-high-hover-bg: #334155;
+
+  --btn-gray-high-bg: #4b5563;
+  --btn-gray-high-text: #ffffff;
+  --btn-gray-high-hover-bg: #374151;
+
+  --btn-red-high-bg: #dc2626;
+  --btn-red-high-text: #ffffff;
+  --btn-red-high-hover-bg: #b91c1c;
+
+  --btn-yellow-high-bg: #ca8a04;
+  --btn-yellow-high-text: #ffffff;
+  --btn-yellow-high-hover-bg: #a16207;
+
+  --btn-green-high-bg: #16a34a;
+  --btn-green-high-text: #ffffff;
+  --btn-green-high-hover-bg: #15803d;
+
+  --btn-blue-high-bg: #2563eb;
+  --btn-blue-high-text: #ffffff;
+  --btn-blue-high-hover-bg: #1d4ed8;
+
+  --btn-indigo-high-bg: #4f46e5;
+  --btn-indigo-high-text: #ffffff;
+  --btn-indigo-high-hover-bg: #4338ca;
+
+  --btn-purple-high-bg: #9333ea;
+  --btn-purple-high-text: #ffffff;
+  --btn-purple-high-hover-bg: #7e22ce;
+
+  --btn-pink-high-bg: #db2777;
+  --btn-pink-high-text: #ffffff;
+  --btn-pink-high-hover-bg: #be185d;
+
+  --btn-cyan-high-bg: #0891b2;
+  --btn-cyan-high-text: #ffffff;
+  --btn-cyan-high-hover-bg: #0e7490;
+}
+
+.dark {
+  --btn-slate-bg: #475669;
+  --btn-slate-text: #cbd5e1;
+  --btn-slate-hover-bg: #64748b;
+
+  --btn-gray-bg: rgba(55, 65, 81, 0.3);
+  --btn-gray-text: #d1d5db;
+  --btn-gray-hover-bg: rgba(55, 65, 81, 0.5);
+
+  --btn-red-bg: rgba(127, 29, 29, 0.3);
+  --btn-red-text: #f87171;
+  --btn-red-hover-bg: rgba(127, 29, 29, 0.5);
+
+  --btn-yellow-bg: rgba(113, 63, 18, 0.3);
+  --btn-yellow-text: #fde047;
+  --btn-yellow-hover-bg: rgba(113, 63, 18, 0.5);
+
+  --btn-green-bg: rgba(20, 83, 45, 0.3);
+  --btn-green-text: #4ade80;
+  --btn-green-hover-bg: rgba(20, 83, 45, 0.5);
+  
+  --btn-blue-bg: rgba(30, 58, 138, 0.3);
+  --btn-blue-text: #60a5fa;
+  --btn-blue-hover-bg: rgba(30, 58, 138, 0.5);
+
+  --btn-indigo-bg: rgba(49, 46, 129, 0.3);
+  --btn-indigo-text: #a5b4fc;
+  --btn-indigo-hover-bg: rgba(49, 46, 129, 0.5);
+
+  --btn-purple-bg: rgba(88, 28, 135, 0.3);
+  --btn-purple-text: #c084fc;
+  --btn-purple-hover-bg: rgba(88, 28, 135, 0.5);
+
+  --btn-pink-bg: rgba(131, 24, 67, 0.3);
+  --btn-pink-text: #f9a8d4;
+  --btn-pink-hover-bg: rgba(131, 24, 67, 0.5);
+
+  --btn-cyan-bg: rgba(21, 94, 117, 0.3);
+  --btn-cyan-text: #67e8f9;
+  --btn-cyan-hover-bg: rgba(21, 94, 117, 0.5);
+
+  --toggle-bg: #475569;
+  --toggle-bg-checked: #2563eb;
+}
+
+:root {
+  --toggle-slide-bg: var(--btn-slate-hover-bg, #f1f5f9);
+  --toggle-slide-text: var(--btn-slate-text, #334155);
+  --toggle-slide-hover-bg: #e2e8f0; /* slate-200 */
+  --toggle-slide-border: #cbd5e1;   /* slate-300 */
+  --toggle-slide-icon: #64748b;    /* slate-500 */
+}
+
+.dark {
+  --toggle-slide-bg: var(--btn-slate-bg, #475569);
+  --toggle-slide-text: var(--btn-slate-text, #cbd5e1);
+  --toggle-slide-hover-bg: var(--btn-slate-hover-bg, #64748b);
+  --toggle-slide-border: #475569; /* slate-600 */
+  --toggle-slide-icon: #94a3b8;   /* slate-400 */
+}
+
+:root {
+  /* Default (Gray) */
+  --card-outline-gray-bg: #f9fafb; /* gray-50 */
+  --card-outline-gray-border: #d1d5db; /* gray-300 */
+
+  /* Slate */
+  --card-outline-slate-bg: #f8fafc; /* slate-50 */
+  --card-outline-slate-border: #cbd5e1; /* slate-300 */
+
+  /* Red */
+  --card-outline-red-bg: #fffbfa; /* rose-50 */
+  --card-outline-red-border: #fecaca; /* red-200 */
+
+  /* Yellow */
+  --card-outline-yellow-bg: #fefce8; /* yellow-50 */
+  --card-outline-yellow-border: #fde68a; /* yellow-200 */
+
+  /* Green */
+  --card-outline-green-bg: #f0fdf4; /* green-50 */
+  --card-outline-green-border: #bbf7d0; /* green-200 */
+
+  /* Blue */
+  --card-outline-blue-bg: #f0f9ff; /* blue-50 */
+  --card-outline-blue-border: #bfdbfe; /* blue-200 */
+
+  /* Indigo */
+  --card-outline-indigo-bg: #eef2ff; /* indigo-50 */
+  --card-outline-indigo-border: #c7d2fe; /* indigo-200 */
+
+  /* Purple */
+  --card-outline-purple-bg: #faf5ff; /* purple-50 */
+  --card-outline-purple-border: #e9d5ff; /* purple-200 */
+
+  /* Pink */
+  --card-outline-pink-bg: #fdf2f8; /* pink-50 */
+  --card-outline-pink-border: #fbcfe8; /* pink-200 */
+
+  /* Cyan */
+  --card-outline-cyan-bg: #ecfeff; /* cyan-50 */
+  --card-outline-cyan-border: #a5f3fc; /* cyan-200 */
+}
+
+.dark {
+  /* Default (Gray) */
+  --card-outline-gray-bg: #1f2937; /* gray-800 */
+  --card-outline-gray-border: #334155; /* slate-700 */
+
+  /* Slate */
+  --card-outline-slate-bg: rgba(30, 41, 59, 0.3);
+  --card-outline-slate-border: #64748b; /* slate-500 */
+
+  /* Red */
+  --card-outline-red-bg: rgba(220, 38, 38, 0.3);
+  --card-outline-red-border: #ef4444; /* red-500 */
+
+  /* Yellow */
+  --card-outline-yellow-bg: rgba(113, 63, 18, 0.3);
+  --card-outline-yellow-border: #eab308; /* yellow-500 */
+
+  /* Green */
+  --card-outline-green-bg: rgba(20, 83, 45, 0.3); /* 일관성을 위해 추가 */
+  --card-outline-green-border: #22c55e; /* green-500 */
+
+  /* Blue */
+  --card-outline-blue-bg: rgba(30, 58, 138, 0.3);
+  --card-outline-blue-border: #3b82f6; /* blue-500 */
+
+  /* Indigo */
+  --card-outline-indigo-bg: rgba(49, 46, 129, 0.3);
+  --card-outline-indigo-border: #6366f1; /* indigo-500 */
+
+  /* Purple */
+  --card-outline-purple-bg: rgba(124, 58, 237, 0.3);
+  --card-outline-purple-border: #a855f7; /* purple-500 */
+
+  /* Pink */
+  --card-outline-pink-bg: rgba(131, 24, 67, 0.3);
+  --card-outline-pink-border: #ec4899; /* pink-500 */
+
+  /* Cyan */
+  --card-outline-cyan-bg: rgba(21, 94, 117, 0.3);
+  --card-outline-cyan-border: #06b6d4; /* cyan-500 */
+}
+
+:root {
+  --input-bg: #ffffff;
+  --input-border: #cbd5e1;
+  --input-text: #1e293b;
+
+  --input-disabled-bg: #f5f7fb;
+  --input-disabled-color: rgb(156, 163, 175);
+
+  --input-border-focus: #3b82f6;
+  --input-bg-focus: #ffffff;
+
+  --input-label-color: #64748b;
+  --input-description-color: #94a3b8;
+
+  --input-invalid-text-color: rgb(220, 38, 38);
+
+  --form-input-padding: 0.5rem 0.75rem;
+  --form-input-border-radius: 0.5rem;
+  --form-input-height: 40px;
+  --form-textarea-height: 100px;
+
+  --form-label-font-size: 0.75rem;
+  --form-label-font-weight: 600;
+  --form-label-letter-spacing: 0.025em;
+  --form-label-margin-bottom: 4px;
+
+  --form-description-font-size: 0.8rem;
+  --form-description-margin-bottom: 4px;
+
+
+}
+
+.dark {
+  --input-bg: #1e293b;
+  --input-border: #334155;
+  --input-text: #f1f5f9;
+
+  --input-disabled-bg: #475569;
+  --input-disabled-color: rgb(156, 163, 175);
+  --input-border-focus: #60a5fa; 
+  --input-bg-focus: #1e293b;
+
+  --input-label-color: #94a3b8;
+  --input-description-color: #cbd5e1;
+
+  --input-invalid-text-color: rgb(248, 113, 113);
+}
+
+
+:root {
+  --badge-green-bg: #dcfce7;
+  --badge-green-text: #15803d;
+  --badge-purple-bg: #f3e8ff;
+  --badge-purple-text: #7e22ce;
+  --badge-blue-bg: #dbeafe;
+  --badge-blue-text: #1d4ed8;
+  --badge-red-bg: #fee2e2;
+  --badge-red-text: #b91c1c;
+  --badge-orange-bg: #fef9c3;
+  --badge-orange-text: #a16207;
+  --badge-common-bg: #f1f5f9;
+  --badge-common-text: #475569;
+  --badge-aqua-bg: #CFFAFE;
+  --badge-aqua-text: #06B6D4;
+  --badge-gray-bg: #E5E7EB;
+  --badge-gray-text: #6B7280;
+  --badge-black-bg: #D1D5DB;
+  --badge-black-text: #374151;
+  --badge-pink-bg: #FBCFE8;
+  --badge-pink-text: #DB2777;
+}
+
+/*
+ * =========================================
+ * 2. Badge 다크 모드 색상 변수 (덮어쓰기)
+ * =========================================
+ */
+.dark {
+  --badge-green-bg: rgba(20, 83, 45, 0.3);
+  --badge-green-text: #4ade80;
+  --badge-purple-bg: rgba(88, 28, 135, 0.3);
+  --badge-purple-text: #c084fc;
+  --badge-blue-bg: rgba(30, 58, 138, 0.3);
+  --badge-blue-text: #60a5fa;
+  --badge-red-bg: rgba(127, 29, 29, 0.3);
+  --badge-red-text: #f87171;
+  --badge-orange-bg: rgba(118, 80, 5, 0.3);
+  --badge-orange-text: #facc15;
+  --badge-common-bg: rgba(15, 23, 42, 0.3);
+  --badge-common-text: #94a3b8;
+  --badge-aqua-bg: rgba(6, 182, 212, 0.3);
+  --badge-aqua-text: #22D3EE;
+  --badge-gray-bg: rgba(107, 114, 128, 0.3);
+  --badge-gray-text: #9CA3AF;
+  --badge-black-bg: rgba(55, 65, 81, 0.3);
+  --badge-black-text: #D1D5DB;
+  --badge-pink-bg: rgba(219, 39, 119, 0.3);
+  --badge-pink-text: #F472B6;
+}
+
+*, :before, :after {
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 0.9rem;
+}
+
+:root {
+  --table-row-border-bottom: #d1d5db;
+  --table-row-bg-hover: rgb(248 250 252);
+  --table-row-bg-selected: rgb(219 234 254);
+}
+
+.dark {
+  --table-row-border-bottom: #334155;
+  --table-row-bg-hover: rgb(51 65 85 / 0.5);
+  --table-row-bg-selected: rgb(30 58 138 / 0.5);
+}

@@ -1,0 +1,19 @@
+.__select {
+  padding: 0.5rem;
+  font-size: 1rem; 
+  line-height: 1.5rem; 
+
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  background-color: #ffffff;
+  color: #0f172a;
+}
+.__select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #a855f7;
+}
+html[data-bs-theme="dark"] .__select {
+  border-color: #475569;
+  background-color: #334155;
+  color: #ffffff;
+}

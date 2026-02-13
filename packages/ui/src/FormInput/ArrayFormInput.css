@@ -1,0 +1,61 @@
+.__array-input-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.__array-input-label {
+  margin-bottom: 0.25rem; 
+  display: inline-block; 
+  margin-bottom: 0.25rem; 
+  font-weight: var(--form-label-font-weight);
+  font-size: var(--form-label-font-size);
+  padding-left: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: var(--form-label-letter-spacing);
+  color: var(--input-label-color);
+}
+
+.__array-input-add-section {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.__array-input-field {
+  padding: var(--form-input-padding);
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: var(--form-input-border-radius);
+  color: var(--input-text);
+}
+
+.__array-input-list-section {
+  display: flex;
+  flex-direction: row;
+  margin-top: 0.5rem;
+  gap: 8px;
+  overflow: auto;
+}
+
+.__array-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background-color: #e0e7ff;
+  color: #4f46e5;
+}
+.__array-item:hover {
+  background-color: #c7d2fe;
+}
+
+.dark .__array-item {
+  background-color: #4338ca;
+  color: #d8b4fe;
+}
+.dark .__array-item:hover {
+  background-color: #5b21b6;
+}

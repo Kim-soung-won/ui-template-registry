@@ -1,0 +1,45 @@
+.__page-loading_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.__page-loading_spinner {
+  animation: spin 1s linear infinite;
+  color: #374151; /* gray-700 */
+}
+
+.dark .__page-loading_spinner {
+  color: #9ca3af; /* gray-400 */
+}
+
+.__page-loading_label {
+  font-size: 0.875rem; /* 14px */
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: #6b7280; /* gray-500 */
+  animation: pulse 1.5s ease-in-out infinite; /* 부드럽게 깜빡이는 효과 */
+}
+
+.dark .__page-loading_label {
+  color: #9ca3af; /* gray-400 */
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

@@ -1,0 +1,1 @@
+export { useStyleScope, WeAiTemplateProvider} from "./StyleScopeContext";

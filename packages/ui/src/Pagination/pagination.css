@@ -1,0 +1,133 @@
+.__pagination-container {
+  display: flex;
+  gap: 16px;
+  margin: 10px 0px 10px 0px;
+  justify-content: space-between; /* 양 끝 정렬 유지 */
+
+  border: 1px solid rgb(229, 231, 235);
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  padding: 10px 20px;
+}
+
+/* --- 다크 모드 스타일 (제공된 스타일) --- */
+.dark .__pagination-container {
+  border-color: rgba(100, 116, 139, 0.3); /* border-slate-700/30 */
+  background-color: #0f172a; /* bg-slate-900 */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* --- 1. 정보 영역 스타일 (Left Section) --- */
+.__pagination-info-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #4b5563; /* text-gray-600 */
+}
+
+.dark .__pagination-info-area {
+  color: #94a3b8; /* text-slate-400 */
+}
+
+.__pagination-total-info {
+  /* 총 항목 수는 조금 덜 강조 */
+  color: #9ca3af; /* text-gray-400 */
+}
+
+.dark .__pagination-total-info {
+  color: #475569; /* dark:text-slate-600 */
+}
+
+/* --- 2. 페이지 네비게이션 영역 스타일 --- */
+.__pagination-navigation {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 이전/다음 버튼 스타일 */
+.__pagination-nav-button {
+  padding: 6px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #4b5563;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.__pagination-nav-button:hover:not([disabled]) {
+  background-color: #f3f4f6; /* hover:bg-gray-100 */
+}
+
+.__pagination-nav-button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.dark .__pagination-nav-button {
+  border-color: #475569;
+  background-color: #1e293b;
+  color: #94a3b8;
+}
+
+.dark .__pagination-nav-button:hover:not([disabled]) {
+  background-color: #334155; /* dark:hover:bg-slate-700 */
+}
+
+/* 페이지 번호 목록 스타일 */
+.__pagination-page-list {
+  display: flex;
+  gap: 4px;
+}
+
+.__pagination-page-number {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background-color: transparent;
+  color: #4b5563;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.__pagination-page-number:hover {
+  background-color: #f3f4f6;
+}
+
+.__pagination-page-number.__active {
+  border-color: #3b82f6; /* border-blue-500 */
+  background-color: #3b82f6; /* bg-blue-500 */
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.dark .__pagination-page-number {
+  color: #94a3b8;
+}
+
+.dark .__pagination-page-number:hover:not(.__active) {
+  background-color: #334155;
+}
+
+.dark .__pagination-page-number.__active {
+  border-color: #60a5fa; /* dark:border-blue-400 */
+  background-color: #60a5fa; /* dark:bg-blue-400 */
+  color: #0f172a;
+}
+
+/* 생략 부호 (...) 스타일 */
+.__pagination-ellipsis {
+  align-self: center;
+  color: #9ca3af;
+  padding: 0 4px;
+}
+
+.dark .__pagination-ellipsis {
+  color: #475569;
+}
